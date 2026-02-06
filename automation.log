@@ -1,0 +1,558 @@
+2026-02-05 13:45:45 INFO  TestCase001LoginToAcc:39 - Browser selected: edge
+2026-02-05 13:45:45 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 13:48:25 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 13:48:25 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 13:48:38 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 13:48:39 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 13:48:39 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 13:48:39 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 13:48:40 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 13:48:40 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:48:50 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:48:50 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:48:50 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:49:00 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:00 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:00 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:49:10 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:10 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:10 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:49:20 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:20 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [4106c7173756aa297ca084486267bf2b, findElement {value=//a[@title="My Account"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52146}, goog:processID: 43908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4106c7173756aa297ca084486267bf2b
+2026-02-05 13:49:20 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:49:46 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 13:49:46 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 13:49:51 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 13:49:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 13:49:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 13:49:51 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 13:49:52 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 13:49:52 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:50:03 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [59c33ae62581f7ec21c0f53a4c9659ad, findElement {using=xpath, value=//a[@title="My Account"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63273}, goog:processID: 33224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 59c33ae62581f7ec21c0f53a4c9659ad
+2026-02-05 13:50:03 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [59c33ae62581f7ec21c0f53a4c9659ad, findElement {using=xpath, value=//a[@title="My Account"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63273}, goog:processID: 33224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 59c33ae62581f7ec21c0f53a4c9659ad
+2026-02-05 13:50:03 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:50:13 ERROR TestCase001LoginToAcc:43 - Error occurred during login: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [59c33ae62581f7ec21c0f53a4c9659ad, findElement {using=xpath, value=//a[@title="My Account"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63273}, goog:processID: 33224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 59c33ae62581f7ec21c0f53a4c9659ad
+2026-02-05 13:50:13 DEBUG TestCase001LoginToAcc:44 - org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="My Account"]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [59c33ae62581f7ec21c0f53a4c9659ad, findElement {using=xpath, value=//a[@title="My Account"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2421176\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63273}, goog:processID: 33224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://192.168.55.102:4444/se..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 59c33ae62581f7ec21c0f53a4c9659ad
+2026-02-05 13:50:13 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:50:59 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 13:50:59 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 13:51:03 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 13:51:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 13:51:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 13:51:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 13:51:10 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 13:51:10 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:51:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:51:11 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:51:12 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:51:14 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 13:51:14 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:51:14 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:51:15 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:51:16 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:51:16 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:51:16 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:51:17 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:51:18 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:51:18 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:51:19 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:51:19 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:51:21 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:51:21 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:51:21 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:51:22 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:51:24 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:51:25 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 13:54:59 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 13:54:59 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 13:55:05 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 13:55:05 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 13:55:09 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 13:55:10 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 13:55:10 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 13:55:10 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:10 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:11 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:11 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:13 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:55:13 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:15 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:16 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:16 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:18 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:19 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:19 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:21 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:22 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:23 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:23 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:23 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 13:55:23 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 13:55:24 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:24 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 13:55:24 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:24 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 13:55:26 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:55:26 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 13:55:27 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 13:55:27 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:22:57 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 15:22:57 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:23:07 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 15:23:18 INFO  TestCase001LoginToAcc:56 - Remote WebDriver initialized successfully.
+2026-02-05 15:23:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:23:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:23:19 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:23:20 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:23:20 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:21 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:23 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:25 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:23:25 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:23:25 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:23:26 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:23:26 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:27 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:23:27 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:28 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:32 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:23:32 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:33 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:34 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:23:35 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:39 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:23:39 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:40 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:41 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:41 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:41 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:42 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:43 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:45 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:45 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:46 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:47 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:47 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:48 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:48 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:49 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:51 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:51 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:52 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:53 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:53 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:54 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:54 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:55 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:57 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:23:57 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:23:58 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:23:59 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:23:59 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:24:02 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:24:02 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:24:05 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:39 - Browser selected: firefox
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:51 - Unsupported browser specified: firefox
+2026-02-05 15:24:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:24:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:24:43 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:24:43 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:43 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:43 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:39 - Browser selected: internet
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:51 - Unsupported browser specified: internet
+2026-02-05 15:24:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:24:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:24:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:24:44 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:24:44 ERROR TestCase001LoginToAcc:43 - Error occurred during login: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:24:44 DEBUG TestCase001LoginToAcc:44 - java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+2026-02-05 15:26:50 INFO  TestCase001LoginToAcc:39 - Browser selected: chrome
+2026-02-05 15:26:50 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:26:59 INFO  TestCase001LoginToAcc:58 - Remote WebDriver initialized successfully.
+2026-02-05 15:26:59 INFO  TestCase001LoginToAcc:58 - Remote WebDriver initialized successfully.
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:27:05 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:27:08 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:27:08 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:27:08 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:27:09 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:09 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:11 INFO  TestCase001LoginToAcc:39 - Browser selected: internet
+2026-02-05 15:27:11 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:27:11 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:12 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:14 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:27:15 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:27:18 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:27:18 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:18 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:19 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:27:19 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:19 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:20 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:20 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:22 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:22 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:23 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:23 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:23 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:23 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:24 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:24 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:26 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:27 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:27 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:30 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:27:31 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:31 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:27:35 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:27:35 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:27:37 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:27:37 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:30:11 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:30:11 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:30:11 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:30:11 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:34:06 INFO  TestCase001LoginToAcc:39 - Browser selected: edge
+2026-02-05 15:34:06 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:34:14 INFO  TestCase001LoginToAcc:58 - Remote WebDriver initialized successfully.
+2026-02-05 15:34:16 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:34:16 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:34:16 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:34:17 INFO  TestCase001LoginToAcc:58 - Remote WebDriver initialized successfully.
+2026-02-05 15:34:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:34:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:34:17 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:34:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:34:18 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:34:19 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:19 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:20 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 15:34:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 15:34:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 15:34:22 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 15:34:22 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:23 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:24 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:25 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:34:28 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:34:28 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:28 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:34:29 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:30 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:31 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:34:31 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:32 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:34 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:34 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:34 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:35 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:35 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:36 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:36 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:36 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:37 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:38 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:38 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:38 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:39 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:39 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:39 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:39 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:41 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:41 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:41 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:41 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:42 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:42 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 15:34:42 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 15:34:42 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 15:34:43 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 15:34:44 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:34:46 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 15:34:46 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:34:48 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 15:39:09 INFO  TestCase001LoginToAcc:39 - Browser selected: internet
+2026-02-05 15:39:09 INFO  TestCase001LoginToAcc:45 - Remote execution selected. Setting up remote WebDriver.
+2026-02-05 15:39:36 INFO  TestCase001LoginToAcc:58 - Remote WebDriver initialized successfully.
+2026-02-05 17:28:02 INFO  TestCase001LoginToAcc:39 - Browser selected: edge
+2026-02-05 17:28:02 INFO  TestCase001LoginToAcc:60 - Local execution selected. Setting up local WebDriver.
+2026-02-05 17:28:07 INFO  TestCase001LoginToAcc:66 - EdgeDriver initialized successfully.
+2026-02-05 17:28:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 17:28:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 17:28:18 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 17:28:19 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 17:28:20 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:20 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:23 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:24 INFO  TestCase001LoginToAcc:63 - ChromeDriver initialized successfully.
+2026-02-05 17:28:26 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:28:27 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:28:27 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:28 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:28 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 17:28:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 17:28:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 17:28:32 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 17:28:32 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:32 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:32 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:33 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:33 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:35 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:35 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:37 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:37 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:37 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:38 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:28:38 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:40 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:28:40 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:40 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:41 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:41 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:41 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:41 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:41 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:43 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:43 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:43 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:43 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:28:43 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:45 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:28:45 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:45 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:45 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:46 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:47 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:28:47 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:28:48 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:28:48 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:28:58 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:28:59 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:59:41 INFO  TestCase001LoginToAcc:39 - Browser selected: edge
+2026-02-05 17:59:41 INFO  TestCase001LoginToAcc:60 - Local execution selected. Setting up local WebDriver.
+2026-02-05 17:59:45 INFO  TestCase001LoginToAcc:63 - ChromeDriver initialized successfully.
+2026-02-05 17:59:45 INFO  TestCase001LoginToAcc:66 - EdgeDriver initialized successfully.
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 17:59:48 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-05 17:59:49 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 17:59:49 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:50 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:52 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:59:52 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 17:59:53 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:59:53 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:54 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:55 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:55 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:55 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:55 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:55 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:56 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:56 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:56 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:57 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:58 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:58 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 17:59:59 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-05 18:00:01 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 18:00:01 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-05 18:00:07 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 18:00:09 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-05 18:00:10 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-05 18:00:10 INFO  TestCase001LoginToAcc:35 - Logged out successfully.

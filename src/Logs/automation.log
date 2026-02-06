@@ -1,0 +1,56 @@
+2026-02-06 10:38:36 INFO  TestCase001LoginToAcc:39 - Browser selected: edge
+2026-02-06 10:38:36 INFO  TestCase001LoginToAcc:60 - Local execution selected. Setting up local WebDriver.
+2026-02-06 10:38:42 INFO  TestCase001LoginToAcc:66 - EdgeDriver initialized successfully.
+2026-02-06 10:38:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-06 10:38:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-06 10:38:54 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-06 10:38:55 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-06 10:38:56 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:38:57 INFO  TestCase001LoginToAcc:63 - ChromeDriver initialized successfully.
+2026-02-06 10:38:57 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:38:57 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:38:59 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-06 10:39:00 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-06 10:39:00 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:01 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-02-06 10:39:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-02-06 10:39:01 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-02-06 10:39:01 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-02-06 10:39:01 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:01 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:01 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:02 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:05 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:05 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:05 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:05 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-06 10:39:05 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:07 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:09 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:10 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:10 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:10 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:10 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:10 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:11 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-06 10:39:12 INFO  TestCase001LoginToAcc:40 - Invalid login attempt detected as expected: https://tutorialsninja.com/demo/index.php?route=account/login$ Warning: No match for E-Mail Address and/or Password.
+2026-02-06 10:39:12 INFO  TestCase001LoginToAcc:11 - Starting Test Case: Login to Account
+2026-02-06 10:39:12 INFO  TestCase001LoginToAcc:15 - Clicked on My Account
+2026-02-06 10:39:12 INFO  TestCase001LoginToAcc:18 - Filling out login form
+2026-02-06 10:39:12 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
+2026-02-06 10:39:14 INFO  TestCase001LoginToAcc:27 - Login test passed for valid credentials. Cleaning up by logging out.
+2026-02-06 10:39:15 INFO  TestCase001LoginToAcc:35 - Logged out successfully.
