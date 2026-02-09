@@ -10,7 +10,14 @@ public class homePage {
     By Account = By.xpath("//a[@title=\"My Account\"]");
     By register = By.linkText("Register");
     By Login = By.linkText("Login");
-
+    By search = By.xpath("//input[@name='search']");
+    By searchButton = By.xpath("//span/button");
+    public void clickOnSearchButton() {
+        driver.findElement(searchButton).click();
+    }
+    public void SearchAProduct(String pname){
+        driver.findElement(search).sendKeys(pname);
+    }
     public void clickOnMyAccount() {
         driver.findElement(Account).click();
     }

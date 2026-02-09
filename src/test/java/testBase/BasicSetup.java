@@ -37,7 +37,6 @@ public class BasicSetup {
         System.out.println("BasicSetup setup() executed. logger=" + logger);
         System.out.println("Working dir: " + System.getProperty("user.dir"));
         logger.info("Browser selected: " + browser);
-
         String env=pr.getProperty("execution_env");
 
 
@@ -91,8 +90,8 @@ public class BasicSetup {
         Files.write(source, target);
         return screenPath;
     }
-     @AfterClass
-    public void tearDown() {
-        driver.quit();
-    }
+    //  @AfterClass
+    // public void tearDown() {
+    //     driver.quit();
+    // }
 }

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-06T10:38:35 IST" name="Opencart Test Suite" finished-at="2026-02-06T10:39:18 IST" duration-ms="42835">
+  <suite started-at="2026-02-08T15:47:20 IST" name="Opencart Test Suite" finished-at="2026-02-08T15:47:39 IST" duration-ms="19055">
     <groups>
     </groups>
-    <test started-at="2026-02-06T10:38:35 IST" name="Login Test in edge" finished-at="2026-02-06T10:39:17 IST" duration-ms="42162">
-      <class name="testCases.TestCase001LoginToAcc">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:38:35 IST" name="setup" finished-at="2026-02-06T10:38:54 IST" duration-ms="18634" status="PASS">
+    <test started-at="2026-02-08T15:47:20 IST" name="Add to Cart Test" finished-at="2026-02-08T15:47:39 IST" duration-ms="19055">
+      <class name="testCases.TestCase001AddtoCart">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TestCase001AddtoCart@3ce1e309]" started-at="2026-02-08T15:47:21 IST" name="setup" finished-at="2026-02-08T15:47:36 IST" duration-ms="14942" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,240 +18,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:38:56 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:00 IST" duration-ms="4131" status="PASS">
+        <test-method signature="addToCart(java.lang.String)[pri:0, instance:testCases.TestCase001AddtoCart@3ce1e309]" started-at="2026-02-08T15:47:36 IST" name="addToCart" finished-at="2026-02-08T15:47:39 IST" duration-ms="3184" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[raas3@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
+                <![CDATA[iMac]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:39:00 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:05 IST" duration-ms="4133" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas1@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password12]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:39:05 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:07 IST" duration-ms="2240" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas3@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password12]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:39:07 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:09 IST" duration-ms="2269" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password13]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:39:09 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:12 IST" duration-ms="3169" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas4@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TestCase001LoginToAcc@6aba2b86]" started-at="2026-02-06T10:39:12 IST" name="tearDown" finished-at="2026-02-06T10:39:17 IST" duration-ms="4654" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testCases.TestCase001LoginToAcc -->
-    </test> <!-- Login Test in edge -->
-    <test started-at="2026-02-06T10:38:35 IST" name="Login Test in chrome" finished-at="2026-02-06T10:39:18 IST" duration-ms="42835">
-      <class name="testCases.TestCase001LoginToAcc">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:38:35 IST" name="setup" finished-at="2026-02-06T10:39:01 IST" duration-ms="25491" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:01 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:07 IST" duration-ms="5768" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas3@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:07 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:09 IST" duration-ms="1938" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas1@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password12]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:09 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:10 IST" duration-ms="1256" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas3@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password12]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:10 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:12 IST" duration-ms="1896" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password13]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method signature="loginToAccounts(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:12 IST" name="loginToAccounts" data-provider="LoginCredentials" finished-at="2026-02-06T10:39:15 IST" duration-ms="2793" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[raas4@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[password123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginToAccounts -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TestCase001LoginToAcc@38c6f217]" started-at="2026-02-06T10:39:15 IST" name="tearDown" finished-at="2026-02-06T10:39:18 IST" duration-ms="3117" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testCases.TestCase001LoginToAcc -->
-    </test> <!-- Login Test in chrome -->
+        </test-method> <!-- addToCart -->
+      </class> <!-- testCases.TestCase001AddtoCart -->
+    </test> <!-- Add to Cart Test -->
   </suite> <!-- Opencart Test Suite -->
 </testng-results>

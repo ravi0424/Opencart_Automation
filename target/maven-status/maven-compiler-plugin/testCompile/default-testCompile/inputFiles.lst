@@ -1,11 +1,15 @@
 C:\project\open\src\test\java\PageObject\homePage.java
+C:\project\open\src\test\java\PageObject\ImacPage.java
 C:\project\open\src\test\java\PageObject\Login.java
 C:\project\open\src\test\java\PageObject\LoginPage.java
 C:\project\open\src\test\java\PageObject\MyAccount.java
+C:\project\open\src\test\java\PageObject\ProductPage.java
 C:\project\open\src\test\java\PageObject\RegisterForm.java
+C:\project\open\src\test\java\PageObject\shoppingCart.java
 C:\project\open\src\test\java\testBase\BasicSetup.java
 C:\project\open\src\test\java\testBase\MyListener.java
-C:\project\open\src\test\java\testBase\ublic.java
 C:\project\open\src\test\java\testCases\TestCase001_AccountRegistration.java
+C:\project\open\src\test\java\testCases\TestCase001AddtoCart.java
 C:\project\open\src\test\java\testCases\TestCase001LoginToAcc.java
+C:\project\open\src\test\java\testCases\TestCase001ProductCompare.java
 C:\project\open\src\test\java\Utilities\DP.java

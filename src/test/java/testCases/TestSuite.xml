@@ -28,7 +28,7 @@
     <listeners>
         <listener class-name="testBase.MyListener"/>
     </listeners>
-     <test name="Login Test in edge">
+     <!-- <test name="Login Test in edge">
         <parameter name="browser" value="edge"/>
         <classes>
             <class name="testCases.TestCase001LoginToAcc"/>
@@ -39,7 +39,7 @@
         <classes>
             <class name="testCases.TestCase001LoginToAcc"/>
         </classes>
-    </test>
+    </test> -->
     <!-- <test name="Login Test">
         <parameter name="browser" value="chrome"/>
         <classes>
@@ -64,4 +64,11 @@
             <class name="testCases.TestCase001LoginToAcc"/>
         </classes>
     </test> -->
+    <test name ="Add to Cart Test">
+        <parameter name="productName" value="iMac"/>
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="testCases.TestCase001AddtoCart"/>
+        </classes>
+    </test>
 </suite>

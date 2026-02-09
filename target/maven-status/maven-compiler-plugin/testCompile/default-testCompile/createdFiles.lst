@@ -1,11 +1,15 @@
 testBase\MyListener.class
+testCases\TestCase001AddtoCart.class
 PageObject\Login.class
 PageObject\MyAccount.class
 testCases\TestCase001_AccountRegistration.class
 PageObject\RegisterForm.class
-testBase\ublic.class
+PageObject\ImacPage.class
 PageObject\homePage.class
+PageObject\ProductPage.class
 Utilities\DP.class
 testBase\BasicSetup.class
 PageObject\LoginPage.class
+PageObject\shoppingCart.class
 testCases\TestCase001LoginToAcc.class
+testCases\TestCase001ProductCompare.class
